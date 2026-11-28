@@ -1,0 +1,5 @@
+versione_pubblica=1.0.0
+richiede_stintcompare=1.1.0
+download=https://github.com/ugf-creator/StintCompare-SimHub-Dashboard/releases/latest
+note=Prima versione della dashboard SimHub
+note_en=First release of the SimHub dashboard
