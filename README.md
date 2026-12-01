@@ -14,6 +14,8 @@ A 16:9 dashboard with three screens that switch by themselves with the iRacing s
 
 plus a **"Waiting for Stint Compare"** screen. When Stint Compare is open but iRacing is closed, that screen says **"iRacing is not running"** instead, and stays until iRacing starts.
 
+![Stint Compare - SimHub](Stint%20Compare%20-%20SimHub.djson.00.png)
+
 ### Practice / warm-up
 
 Laid out like Stint Compare's overlay:
@@ -24,6 +26,8 @@ Laid out like Stint Compare's overlay:
 - tyre temperatures with the same colour scale as Stint Compare (or a note when they can't be read)
 - the **9 cars on track around you** (4 ahead, you, 4 behind) in large type, ordered by position around the lap, so your own row never disappears and the others don't flicker
 
+![Stint Compare - SimHub](Stint%20Compare%20-%20SimHub.djson.01.png)
+
 ### Race
 
 - stint length, position and race lap (e.g. *P6 of 24 • lap 35 of 40*), race clock, wind box
@@ -32,6 +36,8 @@ Laid out like Stint Compare's overlay:
 - driver names written as *Surname N.* and iRating; alternating dark/light rows, your own row in teal
 
 > iRacing doesn't report tyre tread live, so the dashboard doesn't show it.
+
+![Stint Compare - SimHub](Stint%20Compare%20-%20SimHub.djson.03.png)
 
 ## Units and colours
 
