@@ -39,6 +39,11 @@ Laid out like Stint Compare's overlay:
 
 ![Stint Compare - SimHub](docs/images/Stint%20Compare%20-%20SimHub.djson.03.png)
 
+**Under Yellow Flag**
+
+![Stint Compare - SimHub](docs/images/Screenshot%202026-12-05%20142316.png)
+
+
 ## Units and colours
 
 - **Metric or imperial**: follows the choice made in Stint Compare. The dashboard shows °C or °F, kPa or psi, km/h or mph accordingly.
