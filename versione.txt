@@ -1,5 +1,5 @@
-versione_pubblica=1.0.1
-richiede_stintcompare=1.1.1
+versione_pubblica=1.0.2
+richiede_stintcompare=1.2.0
 download=https://github.com/ugf-creator/StintCompare-SimHub-Dashboard/releases/latest
 note=Installazione manuale (senza script): niente più segnalazioni dell'antivirus.|Il plugin e la dashboard funzionano come nella 1.0.0.
 note_en=Manual installation (no scripts): no more antivirus warnings.|Plugin and dashboard work as in 1.0.0.
